@@ -3,9 +3,9 @@
 Interactive pathfinding and multi-stop delivery route simulator built as a 2-member team project.
 
 ## Live Demo
-- Frontend (GitHub Pages): https://github.io
-- Repository: https://github.com
-- Note: GitHub Pages serves `index.html` in offline fallback mode. Run `backend_logic.py` locally for live FastAPI responses.
+- Frontend (GitHub Pages): https://pradnkhmkr208-cell.github.io/Mega-Pathfinding-And-Traffic-Simulator/
+- Repository: https://github.com/pradnkhmkr208-cell/Mega-Pathfinding-And-Traffic-Simulator
+- 
 
 
 ## Key Features
