@@ -5,7 +5,7 @@ Interactive pathfinding and multi-stop delivery route simulator built as a 2-mem
 ## Live Demo
 - Frontend (GitHub Pages): https://pradnkhmkr208-cell.github.io/Mega-Pathfinding-And-Traffic-Simulator/
 - Repository: https://github.com/pradnkhmkr208-cell/Mega-Pathfinding-And-Traffic-Simulator
-- 
+  
 
 
 ## Key Features
