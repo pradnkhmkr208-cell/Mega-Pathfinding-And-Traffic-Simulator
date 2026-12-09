@@ -7,6 +7,7 @@ Interactive pathfinding and multi-stop delivery route simulator built as a 2-mem
 - Repository: https://github.com
 - Note: GitHub Pages serves `index.html` in offline fallback mode. Run `backend_logic.py` locally for live FastAPI responses.
 
+
 ## Key Features
 - Pathfinding comparison between **Dijkstra** and **A\*** on a weighted city graph.
 - Multi-stop delivery route ordering using a **greedy** flow.
